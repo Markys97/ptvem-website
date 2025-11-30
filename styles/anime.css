@@ -1,0 +1,242 @@
+/* ================================
+   ANIMATIONS GLOBALES PTVEM
+================================ */
+
+/* Variables timing pour garder une vibe cohérente */
+:root {
+  --anim-fast: 0.25s;
+  --anim-normal: 0.6s;
+  --anim-slow: 1s;
+  --easing-smooth: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* 1. Apparition générale au chargement */
+body {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity var(--anim-normal) var(--easing-smooth),
+    transform var(--anim-normal) var(--easing-smooth);
+}
+
+body.is-loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 2. Reveal au scroll (éléments .reveal) */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--anim-normal) var(--easing-smooth),
+    transform var(--anim-normal) var(--easing-smooth);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 3. Flottement subtil (pull, cards, etc.) */
+
+@keyframes float-slow {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float {
+  animation: float-slow 4.5s ease-in-out infinite;
+}
+
+/* 4. Glow pulsé (autour du produit ou cartes) */
+
+@keyframes glow-pulse {
+  0% {
+    opacity: 0.15;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 0.15;
+    transform: scale(0.98);
+  }
+}
+
+.glow,
+.brand-glow {
+  animation: glow-pulse 3.2s ease-in-out infinite;
+}
+
+/* 5. Rotation lente (pour le dot de la marque, icônes, etc.) */
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  animation: spin-slow 14s linear infinite;
+}
+
+/* 6. Hover global sur les boutons */
+
+.btn,
+.drop-cta-primary,
+.drop-cta-secondary,
+.manifest-cta-primary,
+.manifest-cta-secondary,
+.join-card-cta {
+  transition: transform var(--anim-fast) var(--easing-smooth),
+    box-shadow var(--anim-fast) var(--easing-smooth),
+    background-color var(--anim-fast) var(--easing-smooth),
+    color var(--anim-fast) var(--easing-smooth);
+}
+
+.btn:hover,
+.drop-cta-primary:hover,
+.drop-cta-secondary:hover,
+.manifest-cta-primary:hover,
+.manifest-cta-secondary:hover,
+.join-card-cta:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* 7. Hover sur les cards (drop, join, brand, etc.) */
+
+.product-card,
+.drop-visual,
+.join-card,
+.brand-card,
+.qr-visual {
+  transition: transform var(--anim-normal) var(--easing-smooth),
+    box-shadow var(--anim-normal) var(--easing-smooth);
+  will-change: transform;
+}
+
+.product-card:hover,
+.drop-visual:hover,
+.join-card:hover,
+.brand-card:hover,
+.qr-visual:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* 8. Join-card qui “respire” au survol */
+
+.hover-lift {
+  transition: transform var(--anim-normal) var(--easing-smooth),
+    box-shadow var(--anim-normal) var(--easing-smooth);
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px) scale(1.02) rotate(-0.4deg);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* 9. Micro animation sur icône Telegram / QR */
+
+.join-icon,
+.qr-icon {
+  transition: transform var(--anim-fast) var(--easing-smooth);
+}
+
+.join-card:hover .join-icon,
+.qr-visual:hover .qr-icon {
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* 10. Effet “typing / shimmer” léger sur le tagline hero */
+
+@keyframes shimmer {
+  0% {
+    letter-spacing: 0.08em;
+    opacity: 0.6;
+  }
+  50% {
+    letter-spacing: 0.16em;
+    opacity: 1;
+  }
+  100% {
+    letter-spacing: 0.08em;
+    opacity: 0.6;
+  }
+}
+
+.hero-tagline {
+  animation: shimmer 4s ease-in-out infinite;
+}
+
+/* 11. QR steps : légère entrée et décalage */
+
+.qr-step {
+  opacity: 0;
+  transform: translateX(-12px);
+  transition: opacity var(--anim-normal) var(--easing-smooth),
+    transform var(--anim-normal) var(--easing-smooth);
+}
+
+.qr.is-visible .qr-step {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.qr.is-visible .qr-step:nth-child(2) {
+  transition-delay: 0.1s;
+}
+
+.qr.is-visible .qr-step:nth-child(3) {
+  transition-delay: 0.2s;
+}
+
+/* 12. Manifest : quote qui apparait avec un léger zoom */
+
+.manifest-quote {
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+  transition: opacity var(--anim-normal) var(--easing-smooth),
+    transform var(--anim-normal) var(--easing-smooth);
+}
+
+.manifest.is-visible .manifest-quote {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* 13. Manifest pillars : décalage progressif */
+
+.manifest-pillar {
+  opacity: 0;
+  transform: translateX(10px);
+  transition: opacity var(--anim-normal) var(--easing-smooth),
+    transform var(--anim-normal) var(--easing-smooth);
+}
+
+.manifest.is-visible .manifest-pillar {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.manifest.is-visible .manifest-pillar:nth-child(2) {
+  transition-delay: 0.1s;
+}
+
+.manifest.is-visible .manifest-pillar:nth-child(3) {
+  transition-delay: 0.2s;
+}

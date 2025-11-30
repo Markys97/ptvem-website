@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PTVEM – Prends Ta Vie En Main</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/styles/style.css" />
+    <link rel="stylesheet" href="/styles/anime.css" />
+  </head>
+  <body>
+    <main class="page">
+      <!-- HEADER -->
+      <!-- <header class="header">
+        <div class="header-left">
+          <img src="assets/ptvem-logo.png" alt="PTVEM" class="logo" />
+        </div>
+        <nav class="nav">
+          <button class="nav-link">La marque</button>
+          <button class="nav-link">Drops</button>
+          <button class="nav-cta">Boutique</button>
+        </nav>
+      </header> -->
+
+      <header class="header">
+        <div class="header-left">
+          <img src="assets/ptvem-logo.png" alt="PTVEM" class="logo" />
+        </div>
+
+        <nav class="nav">
+          <button class="nav-link" data-scroll="#brand" data-i18n="nav_brand">
+            La marque
+          </button>
+          <button
+            class="nav-link"
+            data-scroll="#section-drop"
+            data-i18n="nav_drops"
+          >
+            Drops
+          </button>
+          <button
+            class="nav-cta"
+            data-scroll="#section-join"
+            data-i18n="nav_shop"
+          >
+            Boutique
+          </button>
+        </nav>
+
+        <div class="lang-switcher">
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+        </div>
+      </header>
+
+      <!-- SECTION 1 : HERO -->
+      <section class="hero reveal" id="hero">
+        <div class="hero-text">
+          <p class="hero-tagline" data-i18n="hero_tagline">
+            PTVEM — PRENDS TA VIE EN MAIN
+          </p>
+
+          <h1 class="hero-title" data-i18n="hero_title">
+            La marque qui te pousse<br />
+            à construire ta croissance.
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Streetwear motivant pour ceux qui veulent passer à l’action, sortir
+            de l’inaction et enclencher leur propre flux de croissance.
+          </p>
+        </div>
+
+        <div class="hero-product">
+          <div class="product-card float">
+            <span class="glow"></span>
+            <img
+              src="assets/sweat_black.jpg"
+              alt="Sweat PTVEM – Prends ta vie en main"
+              class="product-image"
+            />
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-i18n="hero_btn_drop">
+            Voir le DROP 001
+          </button>
+          <button class="btn btn-secondary" data-i18n="hero_btn_brand">
+            Découvrir la marque
+          </button>
+        </div>
+      </section>
+
+      <!-- SECTION 2 : LA MARQUE PTVEM -->
+      <section class="brand reveal" id="brand">
+        <div class="brand-dot spin"></div>
+
+        <div class="brand-text">
+          <h2 class="brand-title" data-i18n="brand_title">LA MARQUE PTVEM</h2>
+          <p class="brand-description" data-i18n="brand_desc">
+            PTVEM est une marque motivante qui t’aide à passer à l’action, à te
+            discipliner et à enclencher ton propre flux de croissance.
+          </p>
+        </div>
+
+        <div class="brand-visual">
+          <div class="brand-card">
+            <span class="brand-glow"></span>
+            <div class="brand-icon">
+              <span class="brand-icon-neck"></span>
+              <span class="brand-icon-body">PTVEM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="brand-actions">
+          <button class="btn btn-outline" data-i18n="brand_btn_mission">
+            Découvrir la mission →
+          </button>
+        </div>
+      </section>
+
+      <!-- SECTION 3 : DROP DU MOMENT -->
+      <section id="section-drop reveal" class="drop">
+        <div class="drop-header">
+          <span class="drop-tag" data-i18n="drop_tag">Drop 001</span>
+          <h2 class="drop-title" data-i18n="drop_title">
+            PTVEM Classic – Pull rose
+          </h2>
+          <p class="drop-sub" data-i18n="drop_sub">
+            La première pièce officielle du mouvement PTVEM.
+          </p>
+        </div>
+
+        <div class="drop-body">
+          <div class="drop-visual-wrap">
+            <div class="drop-visual">
+              <div class="drop-visual-inner">
+                <!-- Remplace par la même image du pull rose ou un angle différent -->
+                <img src="assets/ptvem12.jpg" alt="Pull PTVEM – Drop 001" />
+              </div>
+            </div>
+          </div>
+
+          <div class="drop-copy">
+            <p class="drop-text" data-i18n="drop_text">
+              Un sweat minimaliste, doux et affirmé, pensé comme un rappel
+              permanent : ta vie ne change que lorsque tu décides d’agir...
+            </p>
+
+            <div class="drop-meta">
+              <span class="drop-chip" data-i18n="drop_chip_unisex"
+                >Unisexe</span
+              >
+              <span class="drop-chip" data-i18n="drop_chip_color"
+                >Couleur : rose poudré</span
+              >
+              <span class="drop-chip" data-i18n="drop_chip_qr"
+                >QR + ID unique</span
+              >
+              <span class="drop-chip" data-i18n="drop_chip_sizes">S–XL</span>
+            </div>
+
+            <div class="drop-cta-row">
+              <button class="drop-cta-primary" data-i18n="drop_btn_collection">
+                Voir la collection complète
+              </button>
+              <button class="drop-cta-secondary" data-i18n="drop_btn_shop">
+                Accéder à la boutique
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 : SYSTÈME QR PTVEM -->
+      <section id="section-qr reveal" class="qr">
+        <div class="qr-header">
+          <div class="qr-icon">
+            <!-- simple icône QR abstraite -->
+            ▢▢
+          </div>
+          <h2 class="qr-title" data-i18n="qr_title">SYSTÈME QR PTVEM</h2>
+          <p class="qr-text" data-i18n="qr_text">
+            Chaque pièce PTVEM possède une identité numérique : un QR unique par
+            collection et un code unique sur ton vêtement. C’est ton lien direct
+            avec le mouvement.
+          </p>
+        </div>
+
+        <div class="qr-body">
+          <!-- Colonne 1 : étapes -->
+          <div class="qr-steps reveal">
+            <div class="qr-step reveal">
+              <div class="qr-step-number">1</div>
+              <div class="qr-step-text" data-i18n="qr_step1">
+                <strong>Tu scannes le QR au col.</strong><br />
+                Le même pour toute la collection (ex : DROP 001).
+              </div>
+            </div>
+
+            <div class="qr-step reveal">
+              <div class="qr-step-number">2</div>
+              <div class="qr-step-text" data-i18n="qr_step2">
+                <strong>Tu entres ton ID unique.</strong><br />
+                Le code imprimé sous le QR (ex : 501) identifie ta pièce.
+              </div>
+            </div>
+
+            <div class="qr-step reveal">
+              <div class="qr-step-number">3</div>
+              <div class="qr-step-text" data-i18n="qr_step3">
+                <strong>Tu accèdes à ton espace PTVEM.</strong><br />
+                Page authentifiée avec ton produit, ton drop et le mouvement
+                derrière.
+              </div>
+            </div>
+          </div>
+
+          <!-- Colonne 2 : visuel abstrait QR + ID -->
+          <div class="qr-visual-wrap">
+            <div class="qr-visual">
+              <div class="qr-visual-inner">
+                <div class="qr-code-box">QR<br />Collection</div>
+                <div class="qr-code-box">Page<br />PTVEM</div>
+                <div class="qr-id-box">
+                  <span class="qr-id-dot"></span>
+                  ID : 501
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="qr-footnote" data-i18n="qr_footnote">
+          1 QR par collection · 1 ID unique par pièce · 1 histoire personnelle
+          derrière chaque vêtement.
+        </p>
+      </section>
+
+      <!-- SECTION 5 : MANIFESTE DE VIE -->
+      <section id="section-manifest reveal" class="manifest">
+        <div class="manifest-header">
+          <p class="manifest-kicker" data-i18n="manifest_kicker">MANIFESTE</p>
+          <h2 class="manifest-title" data-i18n="manifest_title">
+            Manifeste de vie PTVEM
+          </h2>
+          <p class="manifest-sub" data-i18n="manifest_sub">
+            La philosophie derrière la marque : grandir en faisant grandir les
+            autres.
+          </p>
+        </div>
+
+        <div class="manifest-body">
+          <!-- Colonne gauche : citation -->
+          <div class="manifest-left reveal">
+            <div class="manifest-quote reveal" data-i18n="manifest_quote">
+              « Aider les autres à améliorer leur vie. »
+              <div
+                class="manifest-quote-footer"
+                data-i18n="manifest_quote_footer"
+              >
+                — GHANGA MOUCKELA BREXE JUNIOR
+              </div>
+            </div>
+          </div>
+
+          <!-- Colonne droite : piliers -->
+          <div class="manifest-right">
+            <div class="manifest-pillars">
+              <div class="manifest-pillar reveal">
+                <span class="manifest-pillar-dot"></span>
+                <div class="manifest-pillar-text" data-i18n="manifest_pillar1">
+                  <strong>S’améliorer soi-même</strong><br />
+                  travailler sa discipline, transformer ses échecs en leçons et
+                  incarner les valeurs que l’on veut voir chez les autres.
+                </div>
+              </div>
+
+              <div class="manifest-pillar reveal">
+                <span class="manifest-pillar-dot"></span>
+                <div class="manifest-pillar-text" data-i18n="manifest_pillar2">
+                  <strong>Transmettre et créer</strong><br />
+                  partager ce que l’on apprend et développer des projets qui
+                  facilitent la vie des autres.
+                </div>
+              </div>
+
+              <div class="manifest-pillar reveal">
+                <span class="manifest-pillar-dot"></span>
+                <div class="manifest-pillar-text" data-i18n="manifest_pillar3">
+                  <strong>Encourager et élever</strong><br />
+                  donner de la force, croire au potentiel de chacun et laisser
+                  derrière soi des gens plus forts.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="manifest-cta-row">
+          <button class="manifest-cta-primary" data-i18n="manifest_btn_read">
+            Lire le manifeste complet
+          </button>
+          <button
+            class="manifest-cta-secondary"
+            data-i18n="manifest_btn_download"
+          >
+            Télécharger le manifeste en PDF
+          </button>
+        </div>
+      </section>
+
+      <!-- SECTION 6 : REJOINDRE LE MOUVEMENT -->
+      <section id="section-join reveal" class="join">
+        <div class="join-header">
+          <p class="join-kicker" data-i18n="join_kicker">COMMUNAUTÉ</p>
+          <h2 class="join-title" data-i18n="join_title">
+            Rejoins le mouvement PTVEM
+          </h2>
+          <p class="join-text" data-i18n="join_text">
+            Motivation, drops, coulisses, rappels pour passer à l’action. Une
+            communauté qui avance dans la même direction que toi.
+          </p>
+        </div>
+
+        <div class="join-card hover-lift">
+          <div class="join-icon">
+            <!-- Icône type Telegram stylisée -->
+            ✈
+          </div>
+          <div class="join-card-main">
+            <div class="join-card-title" data-i18n="join_card_title">
+              PTVEM – Canal Telegram
+            </div>
+            <div class="join-card-sub" data-i18n="join_card_sub">
+              Reçois les annonces, les drops et des messages de croissance.
+            </div>
+          </div>
+          <a
+            href="https://t.me/ptvem"
+            class="join-card-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="join_btn"
+          >
+            Rejoindre
+          </a>
+        </div>
+
+        <p class="join-footnote" data-i18n="join_footnote">
+          Ton vêtement est un rappel visuel. La communauté est un rappel
+          quotidien.
+        </p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <!-- tu peux réutiliser ton logo principal -->
+            <img src="assets/ptvem-logo.png" alt="PTVEM" />
+          </div>
+          <div class="footer-links">
+            <a
+              href="#section-brand"
+              data-scroll="#section-brand"
+              data-i18n="nav_brand"
+              >La marque</a
+            >
+            <a
+              href="#section-drop"
+              data-scroll="#section-drop"
+              data-i18n="nav_drops"
+              >Drops</a
+            >
+            <a href="#section-qr" data-scroll="#section-qr">QR System</a>
+            <a href="#section-manifest" data-scroll="#section-manifest"
+              >Manifeste</a
+            >
+            <a href="#section-join" data-scroll="#section-join">Communauté</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span data-i18n="footer_1"
+            >© 2025 PTVEM — Prends ta vie en main.</span
+          >
+          <span data-i18n="footer_2"
+            >Conçu pour celles et ceux qui veulent grandir.</span
+          >
+        </div>
+      </footer>
+      <script src="./script.js"></script>
+    </main>
+  </body>
+</html>
